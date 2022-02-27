@@ -10,6 +10,12 @@ It may be caused by permission problems or data corruption.
 
 它可能是由权限问题或数据损坏引起的。
 
+#### [Errno 3]
+
+Input number out of range.
+
+输入数字超出范围。
+
 ### Notice (提示)
 
 When you see these errors, please try the following scheme.
