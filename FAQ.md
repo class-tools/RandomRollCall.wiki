@@ -16,15 +16,19 @@ Input number out of range.
 
 输入数字超出范围。
 
+Tips: (0 < (min or max) < 100000) and (min < max).
+
+提示：(0 < (最小值 或 最大值) < 100000) and (最小值 < 最大值)。
+
 ### Notice (提示)
 
-When you see these errors, please try the following scheme.
+When you see these errors, please try the following scheme:
 
-当你看到这些错误时，请试试下面的方案。
+当你看到这些错误时，请试试下面的方案：
 
-Please try to re-install this program.
+Try to re-install this program.
 
-请尝试重新安装本程序。
+尝试重新安装本程序。
 
 If it still doesn't work, create an Issue to report it.
 
