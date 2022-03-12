@@ -2,9 +2,9 @@
 
 **目前，本程序仅支持 Windows 系统。**
 
-Download the `.exe` installer file in [Releases](https://github.com/ren-yc/RandomRollCall/releases).
+Download the `.exe` installer file in [Releases](https://github.com/class-tools/RandomRollCall/releases).
 
-从 [Releases](https://github.com/ren-yc/RandomRollCall/releases) 下载 `.exe` 二进制安装文件。
+从 [Releases](https://github.com/class-tools/RandomRollCall/releases) 下载 `.exe` 二进制安装文件。
 
 Run the `.exe` file to install "RandomRollCall".
 

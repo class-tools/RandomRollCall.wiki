@@ -1,8 +1,12 @@
 ### Get Random Number (获取随机数)
 
-Click the number to get a new random number.
+Click "Start" to make the number change continuously.
 
-单击程序中央的数字获取一个新的随机数。
+单击“开始”使数字不断变化。
+
+Click again to stop the change.
+
+再次点击以停止变化。
 
 ### Change Random Number Range (更改随机数范围)
 

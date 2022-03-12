@@ -4,9 +4,9 @@ Welcome!
 
 ### Main source file (主程序)
 
-**Commits should obey our [Commit Rule](https://github.com/ren-yc/RycGitCommitMsgStd).**
+**Commits should obey our [Commit Rule](https://github.com/class-tools/CTGitCommitMsgStd).**
 
-**提交需使用我们的 [提交格式](https://github.com/ren-yc/RycGitCommitMsgStd)。**
+**提交需使用我们的 [提交格式](https://github.com/class-tools/CTGitCommitMsgStd)。**
 
 After that, you can create a pull request to contribute to this project.
 
